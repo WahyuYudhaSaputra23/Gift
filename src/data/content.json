@@ -1,0 +1,167 @@
+{
+  "recipientName": "Halimatu Syafiqoh",
+  "nickname": "My Love",
+  "birthday": {
+    "enabled": true,
+    "song": {
+      "title": "A Love Song for You",
+      "file": "/assets/music/birthday.mp3"
+    },
+    "background": "https://i.pinimg.com/736x/34/98/35/349835c6ab7c6a622b684aa3de5f7cdb.jpg"
+  },
+  "timeline": [
+    {
+      "date": "2023-06-10",
+      "title": "First Hello",
+      "photo": "/assets/images/hello.webp",
+      "caption": "Since then, the world learned the way home."
+    },
+    {
+      "date": "2024-01-14",
+      "title": "Sewing Laughter",
+      "photo": "/assets/images/laugh.webp",
+      "caption": "We spell joy from tiny things."
+    },
+    {
+      "date": "2025-09-25",
+      "title": "Your Birthday",
+      "photo": "/assets/images/bday.webp",
+      "caption": "The day the universe entrusted you—answered by my longest gratitude."
+    }
+  ],
+  "thanks": {
+    "song": {
+      "title": "The Soft Afterglow",
+      "file": "/assets/music/thanks.mp3",
+      "artist": "Dari Yudha"
+    }
+  },
+  "gallery": {
+    "song": {
+      "title": "Memories of Us",
+      "file": "/assets/music/gallery.mp3",
+      "artist": "Dari Yudha"
+    },
+    "birthdaySet": ["/assets/images/5.jpeg", "/assets/images/4.jpeg"],
+    "all": [
+      "/assets/images/1.jpeg",
+      "/assets/images/2.jpeg",
+      "/assets/images/3.jpeg"
+    ]
+  },
+  "letter": {
+    "headline": "Untukmu di Hari Spesial 💌",
+    "song": {
+      "title": "Surat Cinta",
+      "file": "/assets/music/letter.mp3",
+      "artist": "Dari Yudha"
+    },
+    "paragraphs": [
+      "Hari itu tepatnya tanggal 22 Agustus 2025, usiamu bertambah satu tahun, dan aku dipenuhi rasa syukur karena masih bisa menemanimu sampai di titik ini. Aku merasa begitu beruntung bisa memilikimu, Kehadiranmu adalah hadiah terbesar dalam hidupku, hadiah yang tidak pernah berhenti membuatku kagum.",
+      "Selamat ulang tahun, cintaku. Aku berdoa semoga setiap langkahmu selalu diberi kemudahan, setiap mimpimu dijaga oleh doa-doa baik, dan setiap senyummu tak pernah kehilangan cahayanya. Semoga hari-harimu penuh dengan kebahagiaan ya sayangg, dan semoga semesta selalu berpihak pada setiap niat tulusmu.",
+      "Aku ingin kamu tahu, apa pun yang terjadi, aku akan selalu berusaha buat ada di sisimu menjadi bahu yang kau sandari, menjadi telinga yang mendengarkanmu, dan menjadi pelindung yang tak pernah lelah menjagamu. Aku tidak berjanji menyingkirkan semua hujan, tetapi aku berjanji untuk selalu menjadi payung yang setia menunggumu, agar kau tak pernah berjalan sendirian.",
+      "Terima kasih sudah menjadi bagian terindah dalam hidupku. Semoga dengan bertambahnya usia ini, cinta kita juga semakin bertambah dewasa, semakin hangat, dan semakin kokoh. Selamat ulang tahun, sayang. Semoga doa-doa terbaik selalu menemukan jalan untuk memelukmu, seperti aku yang tak pernah berhenti mencintaimu."
+    ]
+  },
+  "game": {
+    "song": {
+      "title": "Memories of Us",
+      "file": "/assets/music/game.mp3",
+      "artist": "Dari Yudha"
+    },
+    "title": "Kuis Seru Bareng Aku",
+    "intro": "Main bareng yuk! Sepuluh pertanyaan seru yang bisa bikin kamu ketawa (kalau ketawa) dan inget momen kita berdua.",
+    "questions": [
+      {
+        "question": "Siapa yang lebih sering ngambek gak jelas?",
+        "options": ["Aku", "Kamu", "Tetangga", "HP lowbat"],
+        "answer": "Aku"
+      },
+      {
+        "question": "Kalau yudha telat bales chat, kemungkinan besar…",
+        "options": [
+          "Ketiduran",
+          "Main game",
+          "Lagi makan bakso",
+          "Lupa punya pacar 😱"
+        ],
+        "answer": "Main game"
+      },
+      {
+        "question": "Kalau kita punya hewan peliharaan bareng, kira-kira hewan apa?",
+        "options": [
+          "Kucing galak",
+          "Anjing lucu",
+          "Ayam kampus",
+          "Ikan cupang harga 2 ribu"
+        ],
+        "answer": "Kucing galak"
+      },
+      {
+        "question": "Kalau pacarmu tiba-tiba botak, reaksi kamu…",
+        "options": [
+          "Tetep sayang kok",
+          "HAHAHA ngapain",
+          "Mirip Vin Diesel",
+          "Langsung aku jual wig"
+        ],
+        "answer": "HAHAHA ngapain"
+      },
+      {
+        "question": "Kalau aku ngajak jalan tapi duit tinggal 10 ribu, kita bakal…",
+        "options": [
+          "Beli cilok 2 porsi",
+          "Jalan ke taman",
+          "Karaoke di YouTube",
+          "Rebahan bareng"
+        ],
+        "answer": "Rebahan bareng"
+      },
+      {
+        "question": "Siapa yang paling suka nyolong makanan pasangan?",
+        "options": ["Aku", "Kamu", "Tetangga", "Setan lapar"],
+        "answer": "Aku"
+      },
+      {
+        "question": "Kalau aku ngambek, cara tercepat bikin baikan?",
+        "options": [
+          "Dibelikan es teh manis",
+          "Dibilang 'sayang manis'",
+          "Dikasih mie ayam",
+          "Disodorin meme receh"
+        ],
+        "answer": "Dibilang 'sayang manis'"
+      },
+      {
+        "question": "Kalau aku lupa tanggal jadian, kamu bakal…",
+        "options": [
+          "Marah 7 hari",
+          "Kirim essay panjang",
+          "Sindir di story WA",
+          "Diskon sayang 50%"
+        ],
+        "answer": "Marah 7 hari"
+      },
+      {
+        "question": "Kalau aku ketinggalan motor, kita jalan naik apa?",
+        "options": [
+          "Odong-odong",
+          "Delman",
+          "Sepeda tandem",
+          "Jalan kaki sambil nyanyi"
+        ],
+        "answer": "Jalan kaki sambil nyanyi"
+      },
+      {
+        "question": "Kalau kita tiba-tiba dapat tiket gratis liburan, destinasi paling cocok…",
+        "options": [
+          "Pantai (bikin story aesthetic)",
+          "Gunung (biar foto couple goals)",
+          "Warung bakso (budget-friendly)",
+          "Mall cari diskon"
+        ],
+        "answer": "Pantai (bikin story aesthetic)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg-1:#FFF7FA;      /* softpink-50 */
+  --bg-2:#FDEFF4;      /* softpink-100 */
+  --accent:#EAA8C3;    /* softpink-500 */
+  --accent-strong:#DD86A8; /* softpink-600 */
+  --gold:#F2C98F;
+  --text:#2B2540;
+}
+
+/* Candle flame */
+@keyframes flame-flicker {
+  0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
+  40% { transform: translateY(-4px) scale(1.05) rotate(-2deg); opacity: 0.95; }
+  100% { transform: translateY(0) scale(1) rotate(2deg); opacity: 1; }
+}
+.flame {
+  background: radial-gradient(circle at 50% 30%, rgba(255,220,140,1) 0%, rgba(255,180,60,0.9) 30%, rgba(236,116,30,0.6) 60%, rgba(255,255,255,0) 80%);
+  box-shadow: 0 6px 18px rgba(242,201,143,0.12);
+  animation: flame-flicker 700ms ease-in-out infinite;
+  filter: drop-shadow(0 6px 10px rgba(242,201,143,0.14));
+}
+
+/* subtle card shimmer when hover */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.shimmer-hover:hover {
+  background-image: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  background-size: 200% 100%;
+  animation: shimmer 1.2s linear;
+}
+/* -------------------------
+   Gallery: square photo grid
+   ------------------------- */
+
+/* masonry columns (responsive) */
+.masonry-columns {
+  column-gap: 1rem;
+  column-count: 1;
+}
+@media (min-width: 640px) {
+  .masonry-columns { column-count: 2; }
+}
+@media (min-width: 1024px) {
+  .masonry-columns { column-count: 3; }
+}
+@media (min-width: 1280px) {
+  .masonry-columns { column-count: 4; }
+}
+
+/* masonry item must be inline-block to work with columns */
+.masonry-item {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 1rem;
+}
+
+/* square wrapper: height = width via padding-top trick */
+.photo-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 100%; /* 1:1 aspect ratio (square) */
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: #f5f5f7;
+}
+
+/* image fills wrapper and uses object-fit cover for aesthetic crop */
+.photo-wrap .photo-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform .35s ease;
+}
+
+/* subtle zoom-on-hover (desktop) */
+.group:hover .photo-wrap .photo-img {
+  transform: scale(1.05);
+}
+
+/* focus accessibility */
+.masonry-item:focus .photo-wrap .photo-img {
+  transform: scale(1.03);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(234,168,195,0.12);
+}
+
+/* small screens keep square */
+@media (max-width: 420px) {
+  .photo-wrap { padding-top: 100%; }
+}
